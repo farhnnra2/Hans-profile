@@ -77,8 +77,7 @@ export function About() {
                   </div>
                   <div className="flex-1">
                     <h3 className="text-xl font-bold text-white mb-2">Location</h3>
-                    <p className="text-gray-300">Sleman, DI Yogyakarta</p>
-                    <p className="text-gray-400 text-sm mt-2">Indonesia</p>
+                    <p className="text-gray-300">Tegal, Central Java, Indonesia (Open to Relocate)</p>
                   </div>
                 </div>
               </motion.div>
@@ -117,16 +116,13 @@ export function About() {
               <div className="p-6 sm:p-8 bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl">
                 <h3 className="text-2xl font-bold text-white mb-4">Professional Summary</h3>
                 <p className="text-gray-300 leading-relaxed mb-6">
-                  I'm a result-oriented Informatics Engineering graduate and IT professional 
-                  specializing in Quality Assurance (QA) and Quality Control. With experience 
-                  in ensuring system stability through comprehensive test scenarios and regression 
-                  testing, I've successfully achieved 100% test coverage to minimize technical bottlenecks.
+                  I'm an Informatics Engineering graduate and QA professional specializing in manual
+                  and automated testing, API testing, and quality-focused test design. I help ensure
+                  product stability through structured test scenarios, regression testing, and clear documentation.
                 </p>
                 <p className="text-gray-300 leading-relaxed">
-                  While prioritizing technical excellence, I integrate UI/UX principles to ensure 
-                  digital solutions are not only bug-free but also deliver a seamless and optimal 
-                  user experience. My diverse skill set spans across QA testing, UI/UX design, 
-                  and full-stack development.
+                  I also apply UI/UX research to understand user needs and build full-stack web
+                  experiences, including integrating AI services into practical digital products.
                 </p>
               </div>
 
@@ -143,8 +139,8 @@ export function About() {
                   whileHover={{ scale: 1.05 }}
                   className="p-6 bg-gradient-to-br from-pink-600/20 to-pink-800/20 backdrop-blur-sm border border-pink-500/30 rounded-xl text-center"
                 >
-                  <div className="text-3xl sm:text-4xl font-bold text-white mb-2">100%</div>
-                  <div className="text-gray-300 text-sm">Test Coverage</div>
+                  <div className="text-3xl sm:text-4xl font-bold text-white mb-2">900+</div>
+                  <div className="text-gray-300 text-sm">Test Cases Authored</div>
                 </motion.div>
                 <motion.div
                   whileHover={{ scale: 1.05 }}

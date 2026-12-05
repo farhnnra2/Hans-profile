@@ -1,5 +1,5 @@
 import { motion } from 'motion/react';
-import { ArrowDown, Github, Linkedin, Mail, Phone } from 'lucide-react';
+import { ArrowDown, Download, Linkedin, Mail } from 'lucide-react';
 
 // Paw print SVG component
 const PawPrint = ({ className }: { className?: string }) => (
@@ -175,6 +175,18 @@ export function Hero() {
             >
               <Linkedin className="w-4 h-4 sm:w-5 sm:h-5" />
               <span className="text-sm sm:text-base">LinkedIn</span>
+            </motion.a>
+
+            <motion.a
+              href="/CV-Ikhwan-Farhan-Ramadhan.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              whileHover={{ scale: 1.05 }}
+              whileTap={{ scale: 0.95 }}
+              className="flex items-center gap-2 px-6 sm:px-8 py-3 sm:py-4 bg-gradient-to-r from-blue-600 to-purple-600 rounded-full text-white font-medium transition-all hover:shadow-lg hover:shadow-blue-500/50"
+            >
+              <Download className="w-4 h-4 sm:w-5 sm:h-5" />
+              <span className="text-sm sm:text-base">Download CV</span>
             </motion.a>
           </motion.div>
 

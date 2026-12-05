@@ -12,9 +12,8 @@ const experiences = [
     period: 'Oct 2025 - Apr 2026',
     description: 'IT consulting firm focused on digital transformation and custom software development.',
     highlights: [
-      'Designed and executed 100+ comprehensive test scenarios achieving 100% test coverage',
-      'Conducted regular regression testing cycles to maintain system stability',
-      'Generated detailed testing reports to enhance transparency and support continuous improvement',
+      'Designed and executed 100+ test scenarios across key application workflows',
+      'Performed regression testing and documented results to support stable releases',
     ],
     color: 'purple',
   },
@@ -27,66 +26,36 @@ const experiences = [
     description: 'Household Health Supplies (PKRT) company committed to providing high-quality cleaning products.',
     highlights: [
       'Developed end-to-end web applications using Node.js frameworks',
-      'Implemented User-Centered Design (UCD) principles in Figma',
-      'Collaborated with cross-functional teams ensuring efficient development workflows',
+      'Applied User-Centered Design (UCD) principles in Figma and collaborated with cross-functional teams',
     ],
     color: 'pink',
   },
   {
     id: 3,
-    company: 'Pustaka Nusantara AR',
-    role: 'UI/UX Designer',
-    location: 'Yogyakarta (remote)',
-    period: 'Jan 2025 - Mar 2025',
-    description: 'Developed an Augmented Reality mobile application to introduce Nusantara culture to children.',
-    highlights: [
-      'Analyzing trends in child-friendly app design',
-      'Creating the majority of assets for the application',
-      'Designing and prototyping the entire project',
-    ],
-    color: 'blue',
-  },
-  {
-    id: 4,
-    company: 'Rupiahku',
+    company: 'Freelance UI/UX Projects',
     role: 'UI/UX Designer',
     location: 'Yogyakarta',
-    period: 'Oct 2024 - Jan 2025',
-    description: 'Digital wallet website designed to simplify users\' daily digital transactions.',
+    period: 'Oct 2024 - Mar 2025',
+    description: 'Project-based UI/UX design work for digital products in education and financial services.',
     highlights: [
-      'Creating application wireframes and researching financial app design trends',
-      'Selecting color combinations and assets for the application',
-      'Designing visually appealing yet user-friendly interfaces',
+      'Created wireframes and prototypes for digital product experiences',
+      'Researched design trends and selected visual assets aligned with product needs',
+      'Designed user-friendly interfaces for financial and educational applications',
     ],
     color: 'cyan',
   },
   {
-    id: 5,
+    id: 4,
     company: 'IDN Media',
     role: 'Kampus Streamer',
     location: 'Yogyakarta',
     period: 'Aug 2023 - Oct 2023',
     description: 'Supporting daily operations and content management for IDN Media\'s live-streaming platform.',
     highlights: [
-      'Monitored and evaluated daily live-streaming content performance',
-      'Collaborated with creative teams to maintain visual quality',
-      'Compiled performance and engagement reports regularly',
+      'Monitored live-stream performance and content quality',
+      'Collaborated with creative teams and compiled engagement reports',
     ],
-    color: 'rose',
-  },
-  {
-    id: 6,
-    company: 'Repomee',
-    role: 'Fullstack Developer',
-    location: 'Yogyakarta',
-    period: 'Project',
-    description: 'Journal repository platform for university final projects using Design Thinking methodology.',
-    highlights: [
-      'Analyzing user needs using a user-centered approach',
-      'Developing the application\'s user interface',
-      'Prototyping and website development',
-    ],
-    color: 'indigo',
+    color: 'blue',
   },
 ];
 
@@ -95,8 +64,6 @@ const colorVariants: Record<string, { bg: string; border: string; text: string; 
   pink: { bg: 'from-pink-900/30 to-pink-800/30', border: 'border-pink-500/30', text: 'text-pink-400', icon: 'bg-pink-500/20' },
   blue: { bg: 'from-blue-900/30 to-blue-800/30', border: 'border-blue-500/30', text: 'text-blue-400', icon: 'bg-blue-500/20' },
   cyan: { bg: 'from-cyan-900/30 to-cyan-800/30', border: 'border-cyan-500/30', text: 'text-cyan-400', icon: 'bg-cyan-500/20' },
-  rose: { bg: 'from-rose-900/30 to-rose-800/30', border: 'border-rose-500/30', text: 'text-rose-400', icon: 'bg-rose-500/20' },
-  indigo: { bg: 'from-indigo-900/30 to-indigo-800/30', border: 'border-indigo-500/30', text: 'text-indigo-400', icon: 'bg-indigo-500/20' },
 };
 
 export function Experience() {
@@ -120,7 +87,7 @@ export function Experience() {
               transition={{ duration: 0.4 }}
               className="text-purple-400 font-mono text-sm sm:text-base"
             >
-              // My journey
+              // Professional experience
             </motion.span>
             <motion.h2
               initial={{ opacity: 0, y: 20 }}

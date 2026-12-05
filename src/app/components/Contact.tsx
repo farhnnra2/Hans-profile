@@ -25,7 +25,7 @@ export function Contact() {
     {
       icon: MapPin,
       label: 'Location',
-      value: 'Sleman, DI Yogyakarta',
+      value: 'Tegal, Central Java, Indonesia (Open to Relocate)',
       color: 'blue',
     },
     {

@@ -1,7 +1,7 @@
 import { motion } from 'motion/react';
 import { useInView } from 'motion/react';
 import { useRef } from 'react';
-import { Code2, Palette, TestTube2, Users, TrendingUp, Zap } from 'lucide-react';
+import { Code2, Palette, TestTube2, Users } from 'lucide-react';
 import { MatrixRain } from './MatrixRain';
 
 const skillCategories = [
@@ -9,37 +9,58 @@ const skillCategories = [
     title: 'QA & Testing',
     icon: TestTube2,
     color: 'purple',
-    skills: ['Jmeter', 'Cypress', 'QaTools', 'Regression Testing', 'Test Scenarios', 'Bug Tracking'],
+    skills: [
+      'Manual Testing',
+      'Black-Box & Gray-Box',
+      'Regression Testing',
+      'API Testing (Postman/Apidog)',
+      'JMeter',
+      'Cypress',
+      'Playwright',
+      'OWASP ZAP',
+      'Bug Tracking',
+    ],
   },
   {
-    title: 'Design',
+    title: 'UI/UX & Design',
     icon: Palette,
     color: 'pink',
-    skills: ['Figma', 'Canva', 'Corel Draw', 'UI/UX Design', 'Prototyping', 'Wireframing'],
+    skills: [
+      'Figma',
+      'Design Thinking',
+      'Wireframing',
+      'Prototyping',
+      'User-Centered Design',
+      'System Usability Scale (SUS)',
+      'Canva',
+    ],
   },
   {
-    title: 'Development',
+    title: 'Development & AI',
     icon: Code2,
     color: 'blue',
-    skills: ['Node.js', 'React', 'Fullstack Development', 'Version Control', 'Web Development', 'Design Thinking'],
+    skills: [
+      'Node.js',
+      'Express',
+      'React',
+      'Next.js',
+      'Supabase',
+      'REST API',
+      'LLM Integration (Groq/Gemini API)',
+      'Git',
+    ],
   },
   {
-    title: 'Leadership',
+    title: 'Product & Collaboration',
     icon: Users,
     color: 'cyan',
-    skills: ['Team Management', 'Project Management', 'Teamwork', 'Communication', 'Collaboration', 'Mentorship'],
-  },
-  {
-    title: 'Management',
-    icon: TrendingUp,
-    color: 'rose',
-    skills: ['Social Media Management', 'Content Management', 'SOP Development', 'Performance Reporting', 'Quality Assurance', 'Process Improvement'],
-  },
-  {
-    title: 'Soft Skills',
-    icon: Zap,
-    color: 'indigo',
-    skills: ['Creative', 'Hardworking', 'Problem Solving', 'Adaptability', 'Critical Thinking', 'Time Management'],
+    skills: [
+      'Test Scenario Design',
+      'QA Documentation',
+      'SOP Development',
+      'Agile/Scrum',
+      'Cross-functional Collaboration',
+    ],
   },
 ];
 
@@ -48,8 +69,6 @@ const colorVariants: Record<string, { bg: string; border: string; text: string; 
   pink: { bg: 'from-pink-900/40 to-pink-800/40', border: 'border-pink-500/40', text: 'text-pink-400', icon: 'bg-pink-500/20', glow: 'shadow-pink-500/20' },
   blue: { bg: 'from-blue-900/40 to-blue-800/40', border: 'border-blue-500/40', text: 'text-blue-400', icon: 'bg-blue-500/20', glow: 'shadow-blue-500/20' },
   cyan: { bg: 'from-cyan-900/40 to-cyan-800/40', border: 'border-cyan-500/40', text: 'text-cyan-400', icon: 'bg-cyan-500/20', glow: 'shadow-cyan-500/20' },
-  rose: { bg: 'from-rose-900/40 to-rose-800/40', border: 'border-rose-500/40', text: 'text-rose-400', icon: 'bg-rose-500/20', glow: 'shadow-rose-500/20' },
-  indigo: { bg: 'from-indigo-900/40 to-indigo-800/40', border: 'border-indigo-500/40', text: 'text-indigo-400', icon: 'bg-indigo-500/20', glow: 'shadow-indigo-500/20' },
 };
 
 export function Skills() {
@@ -103,7 +122,7 @@ export function Skills() {
           </div>
 
           {/* Skills grid */}
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid sm:grid-cols-2 xl:grid-cols-4 gap-6">
             {skillCategories.map((category, index) => {
               const colors = colorVariants[category.color];
               const Icon = category.icon;
@@ -161,7 +180,7 @@ export function Skills() {
             className="mt-12 text-center"
           >
             <div className="inline-block p-6 bg-gradient-to-r from-purple-900/30 via-pink-900/30 to-blue-900/30 backdrop-blur-sm border border-purple-500/30 rounded-2xl">
-              <h4 className="text-lg font-bold text-white mb-3">Certified Professional</h4>
+              <h4 className="text-lg font-bold text-white mb-3">Certifications</h4>
               <p className="text-gray-300">
                 🎓 Data Engineering Professional - <span className="text-purple-400">RapidMiner</span>
               </p>
