@@ -13,13 +13,7 @@ export function Footer() {
           className="text-center"
         >
           <div className="flex items-center justify-center gap-2 text-gray-400 text-sm">
-            <span>Crafted with</span>
-            <motion.div
-              animate={{ scale: [1, 1.2, 1] }}
-              transition={{ duration: 1, repeat: Infinity, ease: "easeInOut" }}
-            >
-              <Heart className="w-4 h-4 text-pink-500 fill-pink-500" />
-            </motion.div>
+            <span>Crafted</span>
             <span>by</span>
             <span className="text-purple-400 font-medium">Ikhwan Farhan Ramadhan</span>
           </div>
