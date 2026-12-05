@@ -32,20 +32,23 @@ const projects: Project[] = [
     description:
       'Developed a web-based cleaning services platform using a User-Centered Design (UCD) approach and a modern full-stack architecture.',
     technologies: ['Next.js', 'Node.js', 'Supabase', 'Figma'],
+    liveDemo: 'https://www.ayoclean.id/',
   },
   {
     title: 'Repomee — Academic Repository Redesign',
     role: 'UI/UX Designer & Fullstack Developer',
     description:
-      'Redesigned a final-project journal repository platform using Design Thinking, achieving a System Usability Scale (SUS) user satisfaction score of 93.58.',
+      'showed significant improvements in website functionality and user satisfaction, achieving an average SUS score of 93.58, classified as “Excellent” (Grade A). The redesign process yielded a modern and minimalist interface that enables users to access features with ease, enhancing information retrieval and overall engagement.',
     technologies: ['Design Thinking', 'Figma', 'Web Development'],
+    liveDemo: 'https://jsret.knpub.com/index.php/jrest/article/view/531',
   },
   {
-    title: 'Pustaka Nusantara AR',
+    title: 'Rupiahku',
     role: 'UI/UX & Asset Designer',
     description:
-      'Designed the interface, 2D/3D visual assets, and Marker Augmented Reality camera flow for a children’s educational app about Nusantara culture.',
+      'Collaborated closely with the team to navigate local color and style challenges, crafting a design aligned with Indonesian cultural preferences.',
     technologies: ['Figma', 'Marker AR', '2D/3D Assets'],
+    liveDemo: 'https://www.linkedin.com/pulse/bagaimana-kami-merancang-uiux-di-rupiahku-farhan-ramadhan-rjgxc/',
   },
 ];
 
@@ -131,7 +134,7 @@ export function Projects() {
                       rel="noopener noreferrer"
                       className="inline-flex w-fit items-center gap-2 rounded-full bg-gradient-to-r from-purple-600 via-pink-600 to-blue-600 px-5 py-2.5 text-sm font-medium text-white transition-shadow hover:shadow-lg hover:shadow-purple-500/30"
                     >
-                      Live Demo
+                      Open
                       <ExternalLink className="h-4 w-4" />
                     </a>
                   )}

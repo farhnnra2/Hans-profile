@@ -6,6 +6,20 @@ import { Briefcase, Calendar } from 'lucide-react';
 const experiences = [
   {
     id: 1,
+    company: 'Shopee',
+    role: 'ShopeeFood Delivery Partner',
+    location: 'Greater Yogyakarta',
+    period: 'Dec 2025 - Present',
+    description: 'Part-time delivery partner responsible for completing ShopeeFood orders efficiently and reliably.',
+    highlights: [
+      'Responsible for delivering food orders and items efficiently, safely, and on time to customers',
+      'Maintained high customer satisfaction by providing friendly, communicative, and responsive service according to specific order instructions',
+      'Applied strong time-management skills and efficient route planning/navigation to optimize daily order fulfillment',
+    ],
+    color: 'orange',
+  },
+  {
+    id: 2,
     company: 'PT. Javan Cipta Solusi',
     role: 'Quality Control Intern',
     location: 'Sleman',
@@ -18,7 +32,7 @@ const experiences = [
     color: 'purple',
   },
   {
-    id: 2,
+    id: 3,
     company: 'PT. Maraisae Indonesia Persada',
     role: 'Contract Developer',
     location: 'Tegal',
@@ -31,7 +45,7 @@ const experiences = [
     color: 'pink',
   },
   {
-    id: 3,
+    id: 4,
     company: 'Freelance UI/UX Projects',
     role: 'UI/UX Designer',
     location: 'Yogyakarta',
@@ -45,7 +59,7 @@ const experiences = [
     color: 'cyan',
   },
   {
-    id: 4,
+    id: 5,
     company: 'IDN Media',
     role: 'Kampus Streamer',
     location: 'Yogyakarta',
@@ -64,6 +78,7 @@ const colorVariants: Record<string, { bg: string; border: string; text: string; 
   pink: { bg: 'from-pink-900/30 to-pink-800/30', border: 'border-pink-500/30', text: 'text-pink-400', icon: 'bg-pink-500/20' },
   blue: { bg: 'from-blue-900/30 to-blue-800/30', border: 'border-blue-500/30', text: 'text-blue-400', icon: 'bg-blue-500/20' },
   cyan: { bg: 'from-cyan-900/30 to-cyan-800/30', border: 'border-cyan-500/30', text: 'text-cyan-400', icon: 'bg-cyan-500/20' },
+  orange: { bg: 'from-orange-900/30 to-orange-800/30', border: 'border-orange-500/30', text: 'text-orange-400', icon: 'bg-orange-500/20' },
 };
 
 export function Experience() {
