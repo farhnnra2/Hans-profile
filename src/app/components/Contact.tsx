@@ -45,7 +45,7 @@ export function Contact() {
   };
 
   return (
-    <section ref={ref} className="py-20 sm:py-32 bg-slate-950 relative overflow-hidden">
+    <section id="contact" ref={ref} className="py-20 sm:py-32 bg-slate-950 relative overflow-hidden">
       {/* Animated background */}
       <div className="absolute inset-0 overflow-hidden">
         <motion.div

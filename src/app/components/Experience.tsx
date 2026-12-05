@@ -86,7 +86,7 @@ export function Experience() {
   const isInView = useInView(ref, { once: false, amount: 0.1 });
 
   return (
-    <section ref={ref} className="py-20 sm:py-32 bg-gradient-to-b from-slate-950 to-slate-900 relative overflow-hidden">
+    <section id="experience" ref={ref} className="py-20 sm:py-32 bg-gradient-to-b from-slate-950 to-slate-900 relative overflow-hidden">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <motion.div
           initial={{ opacity: 0, y: 50 }}

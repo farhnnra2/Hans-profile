@@ -58,6 +58,7 @@ export function Projects() {
 
   return (
     <section
+      id="projects"
       ref={ref}
       className="relative overflow-hidden bg-gradient-to-b from-slate-900 to-slate-950 py-20 sm:py-32"
     >

@@ -7,6 +7,7 @@ import { Organizations } from './components/Organizations';
 import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
 import { ScrollToTop } from './components/ScrollToTop';
+import { AiChatWidget } from './components/AiChatWidget';
 
 export default function App() {
   return (
@@ -20,6 +21,7 @@ export default function App() {
       <Organizations />
       <Contact />
       <Footer />
+      <AiChatWidget />
     </div>
   );
 }

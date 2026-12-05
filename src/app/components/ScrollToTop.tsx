@@ -35,7 +35,7 @@ export function ScrollToTop() {
           whileHover={{ scale: 1.1 }}
           whileTap={{ scale: 0.9 }}
           onClick={scrollToTop}
-          className="fixed bottom-8 right-8 p-4 bg-gradient-to-br from-purple-600 to-pink-600 rounded-full text-white shadow-lg shadow-purple-500/50 z-50 hover:shadow-2xl hover:shadow-purple-500/60 transition-shadow"
+          className="fixed bottom-6 left-6 p-4 bg-gradient-to-br from-purple-600 to-pink-600 rounded-full text-white shadow-lg shadow-purple-500/50 z-50 hover:shadow-2xl hover:shadow-purple-500/60 transition-shadow"
           aria-label="Scroll to top"
         >
           <ArrowUp className="w-6 h-6" />
