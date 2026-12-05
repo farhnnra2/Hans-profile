@@ -30,7 +30,7 @@ const projects: Project[] = [
     title: 'Ayo Clean Platform (ayoclean.id)',
     role: 'Fullstack Developer',
     description:
-      'Developed a web-based cleaning services platform using a User-Centered Design (UCD) approach and a modern full-stack architecture.',
+      'Developing a web-based product and company catalog and information system, utilizing a User-Centered Design (UCD) approach and a modern full-stack architecture.',
     technologies: ['Next.js', 'Node.js', 'Supabase', 'Figma'],
     liveDemo: 'https://www.ayoclean.id/',
   },
