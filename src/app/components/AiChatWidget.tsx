@@ -27,7 +27,7 @@ const quickPrompts = [
 ];
 
 const fallbackMessage =
-  'Maaf, layanan AI sedang belum tersedia. Kamu tetap bisa menjelajahi bagian portofolio berikut atau menghubungi Ikhwan lewat email.';
+  'Maaf, layanan AI sedang belum tersedia. Kamu tetap bisa menjelajahi bagian portofolio berikut atau menghubungi Farhan lewat email.';
 
 function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === 'object' && value !== null;
@@ -54,7 +54,7 @@ export function AiChatWidget() {
       id: 'welcome',
       role: 'assistant',
       content:
-        'Halo! Saya asisten AI untuk portofolio Farhan Ramadhan. Farhan berpengalaman sebagai QA Engineer, UI/UX Designer, dan Fullstack Developer. Ada yang ingin kamu ketahui?',
+        'Halo! Saya asisten AI untuk portofolio Ikhwan Farhan Ramadhan. Farhan berpengalaman sebagai QA Engineer, UI/UX Designer, dan Fullstack Developer. Ada yang ingin kamu ketahui?',
     },
   ]);
   const messageEndRef = useRef<HTMLDivElement>(null);
@@ -222,7 +222,7 @@ export function AiChatWidget() {
                               href="mailto:ikhwanfarhan20@gmail.com"
                               className="rounded-full border border-pink-300/20 bg-pink-400/10 px-2.5 py-1 text-xs text-pink-200 transition hover:bg-pink-400/20"
                             >
-                              Email Ikhwan
+                              Email
                             </a>
                           </div>
                         )}
