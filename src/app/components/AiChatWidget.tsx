@@ -54,7 +54,7 @@ export function AiChatWidget() {
       id: 'welcome',
       role: 'assistant',
       content:
-        'Halo! Saya asisten AI untuk portofolio Ikhwan Farhan Ramadhan. Farhan berpengalaman sebagai QA Engineer, UI/UX Designer, dan Fullstack Developer. Ada yang ingin kamu ketahui?',
+        'Halo! Saya asisten AI untuk portofolio Ikhwan Farhan Ramadhan (masih dalam tahap uji coba). Farhan berpengalaman sebagai QA Engineer, UI/UX Designer, dan Fullstack Developer. Ada yang ingin kamu ketahui?',
     },
   ]);
   const messageEndRef = useRef<HTMLDivElement>(null);
@@ -138,7 +138,7 @@ export function AiChatWidget() {
                 <Bot className="h-5 w-5" />
               </div>
               <div className="min-w-0">
-                <h2 className="truncate text-sm font-semibold text-white">Farhan&apos;s AI Assistant</h2>
+                <h2 className="truncate text-sm font-semibold text-white">Farhan&apos;s AI Assistant (beta).</h2>
                 <p className="flex items-center gap-1.5 text-xs text-gray-400">
                   <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
                   Siap membantu
