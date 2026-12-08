@@ -19,6 +19,10 @@ type ChatMessage = {
   isFallback?: boolean;
 };
 
+type ImportMetaWithEnv = ImportMeta & {
+  env?: Record<string, string | undefined>;
+};
+
 const quickPrompts = [
   'Pengalaman QA & Testing',
   'Proyek unggulan',
@@ -26,8 +30,15 @@ const quickPrompts = [
   'Kontak & lokasi',
 ];
 
+const defaultChatEndpoint = 'https://puskesmas-bot.onrender.com/api/porto-chat';
+
 const fallbackMessage =
   'Maaf, layanan AI sedang belum tersedia. Kamu tetap bisa menjelajahi bagian portofolio berikut atau menghubungi Farhan lewat email.';
+
+function getChatEndpoint(): string {
+  const envUrl = (import.meta as ImportMetaWithEnv).env?.VITE_PORTO_CHAT_API_URL;
+  return envUrl && envUrl.trim() ? envUrl.trim() : defaultChatEndpoint;
+}
 
 function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === 'object' && value !== null;
@@ -81,10 +92,7 @@ export function AiChatWidget() {
     setIsLoading(true);
 
     try {
-      const endpoint =
-        import.meta.env.VITE_PORTO_CHAT_API_URL ||
-        'https://puskesmas-bot.onrender.com/api/porto-chat';
-      const response = await fetch(endpoint, {
+      const response = await fetch(getChatEndpoint(), {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ message, history }),
@@ -295,7 +303,7 @@ export function AiChatWidget() {
         <button
           type="button"
           onClick={() => setIsOpen(true)}
-          className="group flex items-center gap-2.5 rounded-full bg-gradient-to-r from-purple-600 via-pink-600 to-blue-600 px-4 py-3 text-white shadow-xl shadow-purple-900/40 transition hover:scale-[1.03] hover:shadow-purple-500/30 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pink-300"
+          className="group flex items-center gap-2.5 rounded-full bg-gradient-to-r from-purple-600 via-pink-600 to-blue-600 px-4 py-3 text-white shadow-xl shadow-purple-900/40 transition hover:scale-[1.03] hover:shadow-purple-500/30 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pink-300"
         >
           <span className="relative">
             <MessageCircle className="h-5 w-5" />
