@@ -10,63 +10,67 @@ export function MatrixRain() {
     const ctx = canvas.getContext('2d');
     if (!ctx) return;
 
-    // Set canvas size to match parent
+    const characters =
+      'アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワヲンABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789@#$%^&*()_+-=[]{}|;:,.<>?/~';
+    const fontSize = 16;
+
+    let columns = 0;
+    let drops: number[] = [];
+
+    const initDrops = (colCount: number) => {
+      drops = Array.from({ length: colCount }, () => Math.floor(Math.random() * -40));
+    };
+
     const resizeCanvas = () => {
       const parent = canvas.parentElement;
-      if (parent) {
-        canvas.width = parent.offsetWidth;
-        canvas.height = parent.offsetHeight;
+      if (!parent) return;
+
+      canvas.width = parent.offsetWidth;
+      canvas.height = parent.offsetHeight;
+
+      const nextColumns = Math.max(1, Math.floor(canvas.width / fontSize));
+      if (nextColumns !== columns) {
+        columns = nextColumns;
+        initDrops(columns);
       }
     };
+
     resizeCanvas();
     window.addEventListener('resize', resizeCanvas);
 
-    // Matrix characters - mix of katakana, latin, numbers and symbols
-    const characters = 'アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワヲンABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789@#$%^&*()_+-=[]{}|;:,.<>?/~';
-    const fontSize = 16;
-    const columns = Math.floor(canvas.width / fontSize);
-
-    // Initialize drops - start at random positions
-    const drops: number[] = [];
-    for (let i = 0; i < columns; i++) {
-      drops[i] = Math.floor(Math.random() * -50);
-    }
-
-    // Animation frame
     let animationFrameId: number;
     let lastTime = 0;
-    const fps = 20; // Frames per second
+    const fps = 20;
     const interval = 1000 / fps;
 
     const draw = (currentTime: number) => {
       const deltaTime = currentTime - lastTime;
 
       if (deltaTime > interval) {
-        // Semi-transparent black for fade/trail effect
-        ctx.fillStyle = 'rgba(0, 0, 0, 0.05)';
+        // Pudarkan jejak karakter sebelumnya secara bertahap tanpa menambah kotak gelap solid
+        ctx.save();
+        ctx.globalCompositeOperation = 'destination-out';
+        ctx.fillStyle = 'rgba(0, 0, 0, 0.14)';
         ctx.fillRect(0, 0, canvas.width, canvas.height);
+        ctx.restore();
 
         ctx.font = `${fontSize}px monospace`;
 
         for (let i = 0; i < drops.length; i++) {
-          // Pick random character
           const char = characters[Math.floor(Math.random() * characters.length)];
+          const brightness = (Math.random() * 0.45 + 0.25).toFixed(2);
 
-          // Varying brightness for depth effect
-          const brightness = Math.random() * 0.5 + 0.5;
-          ctx.fillStyle = `rgba(0, 255, 70, ${brightness})`;
+          // Warna ungu/lavender lembut agar selaras dengan aksen Skills & Expertise
+          ctx.fillStyle = `rgba(192, 132, 252, ${brightness})`;
 
-          // Draw the character
           const x = i * fontSize;
           const y = drops[i] * fontSize;
           ctx.fillText(char, x, y);
 
-          // Reset drop to top randomly
-          if (y > canvas.height && Math.random() > 0.95) {
-            drops[i] = 0;
+          if (y > canvas.height && Math.random() > 0.96) {
+            drops[i] = Math.floor(Math.random() * -15);
           }
 
-          // Move drop down
           drops[i]++;
         }
 
@@ -87,7 +91,7 @@ export function MatrixRain() {
   return (
     <canvas
       ref={canvasRef}
-      className="absolute inset-0 opacity-30 pointer-events-none"
+      className="absolute inset-0 opacity-35 pointer-events-none"
       style={{ width: '100%', height: '100%' }}
     />
   );

@@ -76,10 +76,18 @@ export function Skills() {
   const isInView = useInView(ref, { once: false, amount: 0.2 });
 
   return (
-    <section id="skills" ref={ref} className="py-20 sm:py-32 bg-gradient-to-b from-slate-900 to-slate-950 relative overflow-hidden">
+    <section id="skills" ref={ref} className="py-24 sm:py-32 bg-gradient-to-b from-slate-900 via-slate-950 to-slate-900 relative overflow-hidden">
       {/* Animated background */}
-      <div className="absolute inset-0 overflow-hidden">
-        <MatrixRain />
+      <div className="absolute inset-0 overflow-hidden pointer-events-none">
+        <div
+          className="absolute inset-0 opacity-45"
+          style={{
+            WebkitMaskImage: 'linear-gradient(to bottom, transparent 0%, black 18%, black 82%, transparent 100%)',
+            maskImage: 'linear-gradient(to bottom, transparent 0%, black 18%, black 82%, transparent 100%)',
+          }}
+        >
+          <MatrixRain />
+        </div>
         <motion.div
           className="absolute top-40 right-20 w-96 h-96 bg-purple-500/10 rounded-full blur-3xl"
           animate={{
