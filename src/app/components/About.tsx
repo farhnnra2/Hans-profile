@@ -98,7 +98,10 @@ export function About() {
                         🏆 Data Engineering Professional Certification - RapidMiner (2023)
                       </li>
                       <li className="text-gray-300 text-sm">
-                        🏆 Best Division in Perspektif UTY (2024)
+                        🏆 Best Division in Perspektif UTY as leader (2024)
+                      </li>
+                      <li className="text-gray-300 text-sm">
+                        🏆 Video Audio Professional Certification - Bengkel Cinema Indonesia (2021)
                       </li>
                     </ul>
                   </div>
